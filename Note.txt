@@ -1,0 +1,8 @@
+1 : first open github and make a folder 
+2 : then copy the https code. for clone 
+(clone means, taking that folder in your terminal folder ) , 
+README.md is a file we discribe our project in it 
+3 : now come in vs and run "git clone httpscodepaste" commond
+4 : ls (ls -A) commond is used to see all file and folder
+5 : to see status of project , run status commond
+6 : if it is modified , then we do two step process first add and commit
