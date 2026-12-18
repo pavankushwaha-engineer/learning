@@ -8,3 +8,5 @@ README.md is a file we discribe our project in it
 6 : if it is modified or not , then we do two step process first add and commit
 7 : now to add , run  git add filename or git add . for all modified files (adding means we are now commite staged)
 8 : now to commit run git commit -m "message whatever you did in file"
+9 : now final step to push all in github run : git push origin main , commond 
+10 : now make sure that this steps are going to help when you broght folder from github
